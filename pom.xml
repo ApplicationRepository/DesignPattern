@@ -1,0 +1,49 @@
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.dp</groupId>
+    <artifactId>DesignPattern</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <name>00-DesignPattern</name>
+    <url>http://maven.apache.org</url>
+    <modules>
+        <module>01-SingletonPattern</module>
+        <module>02-FactoryPattern</module>
+        <module>03-PrototypePattern</module>
+        <module>04-BuilderPattern</module>
+        <module>05-ProxyPattern</module>
+        <module>06-AdapterPattern</module>
+        <module>07-DecoratorPattern</module>
+        <module>08-BridgePattern</module>
+        <module>09-FacadePattern</module>
+        <module>10-CompositePattern</module>
+        <module>11-FlyweightPattern</module>
+        <module>12-TemplateMethodPattern</module>
+        <module>13-StrategyPattern</module>
+    </modules>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>cn.hutool</groupId>
+            <artifactId>hutool-all</artifactId>
+            <version>5.8.32</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.34</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>DesignPattern</finalName>
+    </build>
+</project>
