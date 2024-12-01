@@ -23,6 +23,15 @@
         <module>11-FlyweightPattern</module>
         <module>12-TemplateMethodPattern</module>
         <module>13-StrategyPattern</module>
+        <module>14-CommandPattern</module>
+        <module>15-ChainOfResponsibilityPattern</module>
+        <module>16-StatePattern</module>
+        <module>17-ObserverPattern</module>
+        <module>18-MediatorPattern</module>
+        <module>19-IteratorPattern</module>
+        <module>20-VisitorPattern</module>
+        <module>21-MementoPattern</module>
+        <module>22-InterpreterPattern</module>
     </modules>
 
     <properties>
