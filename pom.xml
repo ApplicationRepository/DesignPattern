@@ -32,6 +32,7 @@
         <module>20-VisitorPattern</module>
         <module>21-MementoPattern</module>
         <module>22-InterpreterPattern</module>
+        <module>23-SpringPattern</module>
     </modules>
 
     <properties>
